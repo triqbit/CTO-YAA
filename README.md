@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# YAA Group Institutional Website
+
+## Overview
+
+This repository contains the institutional static website for YAA Group. The website is built using HTML, CSS, and minimal vanilla JavaScript to ensure maximum compatibility, performance, and accessibility.
+
+## Features
+
+- **18 Production-Grade Pages**: Organized directory structure with institutional content
+- **Responsive CSS Framework**: Custom CSS framework with 1000+ lines, no external dependencies
+- **Minimal Vanilla JavaScript**: Lightweight JavaScript for enhanced user experience
+- **WCAG AA Accessibility**: Full compliance with Web Content Accessibility Guidelines
+- **GitHub Pages Ready**: Optimized for deployment on GitHub Pages
+
+## Project Structure
+
+```
+/
+├── assets/
+│   ├── css/
+│   │   └── main.css          # Main CSS framework (1000+ lines)
+│   ├── js/
+│   │   └── main.js           # Main JavaScript framework
+│   └── images/               # Optimized images and assets
+├── pages/
+│   ├── about/                # About pages
+│   ├── services/             # Services pages
+│   ├── contact/              # Contact pages
+│   └── ...                   # Other institutional pages
+├── index.html                # Home page
+└── README.md                 # Project documentation
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Web browser (Chrome, Firefox, Safari, Edge)
+- Text editor (VS Code, Sublime Text, etc.)
+- Git (for version control)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-repo/yaa-group-website.git
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. Navigate to the project directory:
+   ```bash
+   cd yaa-group-website
+   ```
 
-## Learn More
+3. Open the `index.html` file in your web browser to view the website locally.
 
-To learn more about Next.js, take a look at the following resources:
+### Development
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Edit HTML files in the `pages/` directory
+- Update styles in `assets/css/main.css`
+- Modify JavaScript in `assets/js/main.js`
+- Test changes by refreshing your browser
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Deployment
 
-## Deploy on Vercel
+The website is ready for deployment on GitHub Pages:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push your changes to the `main` branch
+2. Go to your repository settings on GitHub
+3. Enable GitHub Pages from the `main` branch
+4. Your site will be available at `https://your-username.github.io/yaa-group-website/`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Accessibility
+
+This website follows WCAG AA guidelines:
+
+- Semantic HTML structure
+- Proper heading hierarchy
+- ARIA attributes for interactive elements
+- Keyboard navigation support
+- Sufficient color contrast
+- Alternative text for images
+- Descriptive link text
+
+## Browser Support
+
+- Chrome (latest 2 versions)
+- Firefox (latest 2 versions)
+- Safari (latest 2 versions)
+- Edge (latest 2 versions)
+- Mobile browsers (iOS Safari, Android Chrome)
+
+## Performance
+
+- Optimized images
+- Minified CSS and JavaScript
+- Efficient asset loading
+- Responsive design for all screen sizes
+
+## Contributing
+
+1. Fork the repository
+2. Create a new branch for your feature/fix
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+[MIT License](LICENSE)
+
+## Contact
+
+For questions or support, please contact:
+- Email: info@yaagroup.com
+- Website: https://yaagroup.com

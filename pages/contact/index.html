@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact YAA Group - Get in touch with our team">
+    <title>YAA Group | Contact Us</title>
+    <link rel="stylesheet" href="../../assets/css/main.css">
+    <link rel="icon" href="../../assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="../../">
+                    <img src="../../assets/images/yaa-logo.svg" alt="YAA Group Logo" width="120" height="40">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../../">Home</a></li>
+                    <li><a href="../about/">About</a></li>
+                    <li><a href="../services/">Services</a></li>
+                    <li><a href="../contact/" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p class="subtitle">Get in touch with our team</p>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-info-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Headquarters</h3>
+                        <p>123 Institutional Avenue<br>Suite 500<br>New York, NY 10001</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>Main: (212) 555-1234<br>Toll Free: (800) 555-1234</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Email</h3>
+                        <p>info@yaagroup.com<br>support@yaagroup.com</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M2 7L12 12L22 7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M12 22V12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Business Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday - Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <div class="container">
+                <div class="contact-form-content">
+                    <div class="contact-form-text">
+                        <h2>Get in Touch</h2>
+                        <p>Have questions or want to learn more about our services? Fill out the form below and our team will get back to you promptly.</p>
+                        <p>For immediate assistance, please call us at (212) 555-1234.</p>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="form">
+                            <div class="form-group">
+                                <label for="name">Full Name*</label>
+                                <input type="text" id="name" name="name" required aria-required="true">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email*</label>
+                                <input type="email" id="email" name="email" required aria-required="true">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="organization">Organization</label>
+                                <input type="text" id="organization" name="organization">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject*</label>
+                                <select id="subject" name="subject" required aria-required="true">
+                                    <option value="" disabled selected>Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="services">Services Information</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="partnership">Partnership Opportunities</option>
+                                    <option value="careers">Careers</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message*</label>
+                                <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox" name="newsletter" value="yes">
+                                    Subscribe to our newsletter
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Submit Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="office-locations">
+            <div class="container">
+                <h2 class="section-title">Our Office Locations</h2>
+                <div class="office-locations-grid">
+                    <div class="office-location-card">
+                        <h3>New York</h3>
+                        <p>123 Institutional Avenue<br>Suite 500<br>New York, NY 10001</p>
+                        <p>Phone: (212) 555-1234</p>
+                        <a href="#" class="btn btn-text">Get Directions</a>
+                    </div>
+
+                    <div class="office-location-card">
+                        <h3>London</h3>
+                        <p>456 Governance Square<br>Floor 10<br>London, UK EC1A 1BB</p>
+                        <p>Phone: +44 20 7946 0958</p>
+                        <a href="#" class="btn btn-text">Get Directions</a>
+                    </div>
+
+                    <div class="office-location-card">
+                        <h3>Singapore</h3>
+                        <p>789 Innovation Tower<br>#15-01<br>Singapore 068906</p>
+                        <p>Phone: +65 6221 1234</p>
+                        <a href="#" class="btn btn-text">Get Directions</a>
+                    </div>
+
+                    <div class="office-location-card">
+                        <h3>Sydney</h3>
+                        <p>101 Strategic Boulevard<br>Level 20<br>Sydney, NSW 2000</p>
+                        <p>Phone: +61 2 9264 1234</p>
+                        <a href="#" class="btn btn-text">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What industries does YAA Group serve?</h3>
+                            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-1">
+                                <span class="faq-icon">+</span>
+                            </button>
+                        </div>
+                        <div class="faq-answer" id="faq-answer-1" aria-hidden="true">
+                            <p>YAA Group serves a wide range of industries including education, healthcare, government, non-profit organizations, financial services, and corporate institutions. Our solutions are tailored to meet the unique needs of each sector.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How can I get started with YAA Group services?</h3>
+                            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-2">
+                                <span class="faq-icon">+</span>
+                            </button>
+                        </div>
+                        <div class="faq-answer" id="faq-answer-2" aria-hidden="true">
+                            <p>Getting started is easy! Simply fill out our contact form or call us at (212) 555-1234. Our team will schedule a consultation to understand your needs and recommend the best solutions for your institution.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What makes YAA Group different from other consulting firms?</h3>
+                            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-3">
+                                <span class="faq-icon">+</span>
+                            </button>
+                        </div>
+                        <div class="faq-answer" id="faq-answer-3" aria-hidden="true">
+                            <p>YAA Group stands out through our deep institutional expertise, innovative approach, and commitment to long-term partnerships. We don't just provide recommendations - we work alongside our clients to implement solutions and achieve measurable results.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do you offer customized solutions?</h3>
+                            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-4">
+                                <span class="faq-icon">+</span>
+                            </button>
+                        </div>
+                        <div class="faq-answer" id="faq-answer-4" aria-hidden="true">
+                            <p>Yes, all our solutions are customized to meet the specific needs and challenges of each client. We believe that one-size-fits-all approaches don't work for institutional transformation, which is why we tailor our services to your unique requirements.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What is your approach to sustainability?</h3>
+                            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-5">
+                                <span class="faq-icon">+</span>
+                            </button>
+                        </div>
+                        <div class="faq-answer" id="faq-answer-5" aria-hidden="true">
+                            <p>Sustainability is at the core of our approach. We help institutions develop and implement comprehensive sustainability strategies that address environmental, social, and governance (ESG) factors while driving long-term value creation.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How do you ensure client confidentiality?</h3>
+                            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-answer-6">
+                                <span class="faq-icon">+</span>
+                            </button>
+                        </div>
+                        <div class="faq-answer" id="faq-answer-6" aria-hidden="true">
+                            <p>Client confidentiality is our top priority. We have strict data protection policies, secure systems, and confidentiality agreements in place. All our team members are trained on privacy best practices and adhere to professional ethical standards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to transform your institution?</h2>
+                    <p>Contact us today to learn how YAA Group can help you achieve your strategic objectives.</p>
+                    <a href="tel:+12125551234" class="btn btn-primary">Call Us Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="../../assets/images/yaa-logo-white.svg" alt="YAA Group Logo" width="120" height="40">
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h3>Company</h3>
+                        <ul>
+                            <li><a href="../../">Home</a></li>
+                            <li><a href="../about/">About Us</a></li>
+                            <li><a href="../team/">Our Team</a></li>
+                            <li><a href="../careers/">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="../services/">All Services</a></li>
+                            <li><a href="../governance/">Governance</a></li>
+                            <li><a href="../sustainability/">Sustainability</a></li>
+                            <li><a href="../investors/">Investor Relations</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Resources</h3>
+                        <ul>
+                            <li><a href="../news/">News</a></li>
+                            <li><a href="../events/">Events</a></li>
+                            <li><a href="../media/">Media</a></li>
+                            <li><a href="../contact/" class="active">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a href="../legal/">Terms of Service</a></li>
+                            <li><a href="../privacy/">Privacy Policy</a></li>
+                            <li><a href="../governance/">Governance</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 YAA Group. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.424.727-.666 1.581-.666 2.477 0 1.61.82 3.027 2.053 3.848-.764-.024-1.482-.234-2.11-.583v.062c0 2.256 1.605 4.14 3.737 4.568-.39.106-.803.162-1.227.162-.3 0-.593-.028-.877-.082.593 1.85 2.307 3.198 4.352 3.234-1.595 1.25-3.604 1.995-5.786 1.995-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.092 7.14 2.092 8.57 0 13.255-7.098 13.255-13.254 0-.202-.005-.403-.014-.602.91-.658 1.7-1.475 2.323-2.41z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v2.385z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../assets/js/main.js"></script>
+    <script>
+        // FAQ Accordion functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const toggle = item.querySelector('.faq-toggle');
+                const answer = item.querySelector('.faq-answer');
+                const icon = item.querySelector('.faq-icon');
+                
+                toggle.addEventListener('click', function() {
+                    const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                    
+                    // Close all other FAQ items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.querySelector('.faq-toggle').setAttribute('aria-expanded', 'false');
+                            otherItem.querySelector('.faq-answer').setAttribute('aria-hidden', 'true');
+                            otherItem.querySelector('.faq-icon').textContent = '+';
+                            otherItem.querySelector('.faq-answer').style.maxHeight = null;
+                        }
+                    });
+                    
+                    // Toggle current item
+                    this.setAttribute('aria-expanded', !isExpanded);
+                    answer.setAttribute('aria-hidden', isExpanded);
+                    icon.textContent = isExpanded ? '+' : '−';
+                    
+                    if (!isExpanded) {
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                    } else {
+                        answer.style.maxHeight = null;
+                    }
+                });
+            });
+            
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Simple form validation
+                    const name = this.querySelector('#name').value.trim();
+                    const email = this.querySelector('#email').value.trim();
+                    const subject = this.querySelector('#subject').value;
+                    const message = this.querySelector('#message').value.trim();
+                    
+                    if (!name || !email || !subject || !message) {
+                        alert('Please fill in all required fields.');
+                        return;
+                    }
+                    
+                    if (!validateEmail(email)) {
+                        alert('Please enter a valid email address.');
+                        return;
+                    }
+                    
+                    // Form submission successful
+                    alert('Thank you for your message! We will get back to you shortly.');
+                    this.reset();
+                });
+            }
+            
+            function validateEmail(email) {
+                const re = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+                return re.test(String(email).toLowerCase());
+            }
+        });
+    </script>
+</body>
+</html>
