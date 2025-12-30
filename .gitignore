@@ -1,0 +1,64 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Editor Directories and Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Build and Deployment
+.cache/
+dist/
+build/
+.deploy/
+
+# Environment Files (if any added in future)
+.env
+.env.local
+.env.*.local
+
+# Backup Files
+*.bak
+*.backup
+
+# Archive Files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Documentation Build (if added in future)
+_site/
+.jekyll-cache/
+
+# Local Testing (if added)
+.lighthouseci/
+lighthouse-results/
+
+# Optional: Uncomment if you add Node.js tooling for development
+# node_modules/
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
