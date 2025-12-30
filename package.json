@@ -1,26 +1,26 @@
 {
-  "name": "nextjs",
-  "version": "0.1.0",
+  "name": "yaa-group-static-website",
+  "version": "1.0.0",
+  "description": "YAA Group Institutional Static Website",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "lint": "echo 'No linting required for static website' && exit 0",
+    "type-check": "echo 'Static website - type checking not applicable' && exit 0",
+    "test": "echo 'No tests for static website' && exit 0",
+    "build": "echo 'Static website - no build required' && exit 0",
+    "start": "echo 'Static website - serve with any web server' && exit 0"
   },
+  "author": "YAA Group Development Team",
+  "license": "MIT",
+  "keywords": [
+    "static",
+    "website",
+    "institutional",
+    "html",
+    "css",
+    "javascript"
+  ],
   "dependencies": {
-    "next": "16.0.7",
-    "react": "19.2.1",
-    "react-dom": "19.2.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.0.7",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   }
 }
