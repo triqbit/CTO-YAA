@@ -1,0 +1,26 @@
+{
+  "name": "yaa-group-static-website",
+  "version": "1.0.0",
+  "description": "YAA Group Institutional Static Website",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'No linting required for static website' && exit 0",
+    "type-check": "echo 'Static website - type checking not applicable' && exit 0",
+    "test": "echo 'No tests for static website' && exit 0",
+    "build": "echo 'Static website - no build required' && exit 0",
+    "start": "echo 'Static website - serve with any web server' && exit 0"
+  },
+  "author": "YAA Group Development Team",
+  "license": "MIT",
+  "keywords": [
+    "static",
+    "website",
+    "institutional",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
